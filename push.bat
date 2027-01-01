@@ -2,7 +2,7 @@
 setlocal enabledelayedexpansion
 
 :: Set size limit: 45MB = 47185920 bytes
-set "LIMIT=147185920"
+set "LIMIT=47185920"
 set "FOUND=0"
 
 echo [INFO] Checking Git-tracked changed files larger than 45MB...
